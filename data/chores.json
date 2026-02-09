@@ -1,0 +1,17 @@
+[
+  {
+    "id": "2",
+    "title": "Restock supplies",
+    "start": "2026-02-12T09:00:00",
+    "end": "2026-02-12T10:00:00",
+    "assignedTo": "Bob",
+    "description": "Paper towels and soap"
+  },
+  {
+    "title": "Discuss Claude-code with team",
+    "start": "2026-02-09T16:00",
+    "end": "2026-02-09T17:00",
+    "assignedTo": "Marlish",
+    "id": "1770631656667-702"
+  }
+]

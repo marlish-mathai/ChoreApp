@@ -1,0 +1,56 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chore App - Calendar</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.3/main.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+      #top {
+        padding: 12px;
+        background: #f5f5f5;
+        display: flex;
+        gap: 12px;
+        align-items: center;
+      }
+      #calendar {
+        max-width: 1100px;
+        margin: 20px auto;
+      }
+      .form-row {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+      }
+      input,
+      select {
+        padding: 6px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="top">
+      <div style="font-weight: 600">Office Chores Calendar</div>
+      <form id="newForm" style="display: flex; gap: 8px; align-items: center">
+        <input id="title" placeholder="Title" required />
+        <input id="start" type="datetime-local" required />
+        <input id="end" type="datetime-local" required />
+        <input id="assignedTo" placeholder="Assigned To" />
+        <button type="submit">Add</button>
+      </form>
+    </div>
+
+    <div id="calendar"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.3/main.min.js"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>
